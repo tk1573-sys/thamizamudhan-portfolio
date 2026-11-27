@@ -1,0 +1,2879 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thamiz Amudhan — Data Engineering, AI &amp; Academic Research</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Thamiz Amudhan (Thamizhamudhan K.): Data Engineer, AI Application Developer, Incoming Assistant Professor, and Part-Time PhD Research Scholar."
+    />
+    <meta name="author" content="Thamizhamudhan K. (Thamiz Amudhan)" />
+    <meta property="og:title" content="Thamiz Amudhan — Data Engineering, AI &amp; Academic Research" />
+    <meta
+      property="og:description"
+      content="Personal portfolio of Thamiz Amudhan (Thamizhamudhan K.): Data Engineer, AI Application Developer, Incoming Assistant Professor, and Part-Time PhD Research Scholar."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Thamiz Amudhan Portfolio" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Thamiz Amudhan — Data Engineering, AI &amp; Academic Research" />
+    <meta
+      name="twitter:description"
+      content="Personal portfolio of Thamiz Amudhan (Thamizhamudhan K.): Data Engineer, AI Application Developer, Incoming Assistant Professor, and Part-Time PhD Research Scholar."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1526'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%235e90f2' stroke-width='2.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='system-ui,-apple-system,sans-serif' font-size='25' font-weight='700' fill='%23eef2f8'%3ETA%3C/text%3E%3C/svg%3E"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Thamizhamudhan K.",
+        "alternateName": "Thamiz Amudhan",
+        "jobTitle": "Data Engineer & PhD Research Scholar",
+        "email": "mailto:thamizamudhan0631@gmail.com",
+        "sameAs": [
+          "https://github.com/tk1573-sys",
+          "https://www.linkedin.com/in/thamizamudhan-k-a439141b1"
+        ]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* ==========================================================================
+         THAMIZ AMUDHAN — PORTFOLIO STYLESHEET
+         Palette: Deep Navy, Charcoal Slate, Muted Steel Blue
+         All colors adhere to WCAG AA contrast guidelines.
+         ========================================================================== */
+      :root {
+        --bg-canvas: #070d18;
+        --bg-band: #0a1221;
+        --bg-surface: #0f1a2e;
+        --bg-surface-hover: #14223b;
+        --bg-diagram: #09111f;
+        --border-hairline: rgba(148, 163, 184, 0.16);
+        --border-strong: rgba(148, 163, 184, 0.3);
+        --text-primary: #eef2f8;
+        --text-secondary: #b7c4d8;
+        --text-muted: #8898b2;
+        --accent: #5e90f2;
+        --accent-hover: #7ca7fa;
+        --accent-ink: #071121;
+        --accent-wash: rgba(94, 144, 242, 0.11);
+        --status-note: #d8b572;
+        --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+        --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        --container-max: 1160px;
+        --radius-sm: 6px;
+        --radius-md: 10px;
+        --radius-lg: 14px;
+        --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        background-color: var(--bg-canvas);
+        color: var(--text-primary);
+        font-family: var(--font-sans);
+        font-size: 16px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+        }
+        main section.reveal-pending {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(1200px 620px at 85% -120px, rgba(94, 144, 242, 0.09), transparent 65%),
+          radial-gradient(900px 540px at 10% 350px, rgba(46, 86, 158, 0.07), transparent 60%),
+          var(--bg-canvas);
+        color: var(--text-primary);
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input,
+      textarea {
+        font: inherit;
+        color: inherit;
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--accent-hover);
+        outline-offset: 3px;
+      }
+
+      .skip-link {
+        position: absolute;
+        left: -9999px;
+        top: 0;
+        z-index: 999;
+        background: var(--accent);
+        color: var(--accent-ink);
+        padding: 0.75rem 1.25rem;
+        font-weight: 600;
+        border-radius: 0 0 var(--radius-sm) 0;
+      }
+
+      .skip-link:focus {
+        left: 0;
+      }
+
+      .container {
+        width: 100%;
+        max-width: var(--container-max);
+        margin-inline: auto;
+        padding-inline: 1.5rem;
+      }
+
+      /* ==========================================================================
+         STICKY TOP NAVIGATION (3-ZONE CONTRACT)
+         ========================================================================== */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: rgba(7, 13, 24, 0.88);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+        height: 4rem;
+      }
+
+      .brand-mark {
+        font-weight: 700;
+        font-size: 1.05rem;
+        letter-spacing: -0.015em;
+        color: var(--text-primary);
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .primary-nav {
+        display: flex;
+        align-items: center;
+        gap: 1.75rem;
+      }
+
+      .nav-link {
+        position: relative;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--text-secondary);
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding-block: 0.35rem;
+        transition: color 180ms var(--ease-out);
+      }
+
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 2px;
+        background: var(--accent);
+        transform: scaleX(0);
+        transform-origin: left center;
+        transition: transform 180ms var(--ease-out);
+      }
+
+      .nav-link:hover,
+      .nav-link.is-active {
+        color: var(--text-primary);
+      }
+
+      .nav-link.is-active::after,
+      .nav-link:hover::after {
+        transform: scaleX(1);
+      }
+
+      .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        flex-shrink: 0;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 0.625rem 1.25rem;
+        min-height: 42px;
+        border-radius: var(--radius-sm);
+        font-size: 0.875rem;
+        font-weight: 600;
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        border: 1px solid transparent;
+        transition:
+          background-color 180ms var(--ease-out),
+          border-color 180ms var(--ease-out),
+          color 180ms var(--ease-out),
+          transform 180ms var(--ease-out);
+      }
+
+      .btn:active {
+        transform: translateY(1px);
+      }
+
+      .btn-primary {
+        background: var(--accent);
+        color: var(--accent-ink);
+      }
+
+      .btn-primary:hover {
+        background: var(--accent-hover);
+      }
+
+      .btn-secondary {
+        background: var(--bg-surface);
+        color: var(--text-primary);
+        border-color: var(--border-strong);
+      }
+
+      .btn-secondary:hover {
+        background: var(--bg-surface-hover);
+        border-color: var(--accent);
+      }
+
+      .btn-quiet {
+        background: transparent;
+        color: var(--text-secondary);
+        border-color: var(--border-hairline);
+        padding: 0.5rem 0.95rem;
+        min-height: 40px;
+      }
+
+      .btn-quiet:hover {
+        color: var(--text-primary);
+        border-color: var(--border-strong);
+        background: var(--bg-surface);
+      }
+
+      .btn-header {
+        min-height: 38px;
+        padding: 0.45rem 1rem;
+        font-size: 0.8125rem;
+      }
+
+      .menu-toggle {
+        display: none;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border-radius: var(--radius-sm);
+        border: 1px solid var(--border-hairline);
+        background: var(--bg-surface);
+        color: var(--text-primary);
+        cursor: pointer;
+      }
+
+      .mobile-drawer {
+        display: none;
+        border-top: 1px solid var(--border-hairline);
+        background: var(--bg-band);
+        padding: 1rem 1.5rem 1.25rem;
+      }
+
+      .mobile-drawer.is-open {
+        display: block;
+      }
+
+      .mobile-drawer-links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.5rem 1rem;
+      }
+
+      .mobile-drawer-links a {
+        padding: 0.65rem 0.25rem;
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        font-size: 0.9375rem;
+        font-weight: 500;
+        color: var(--text-secondary);
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .mobile-drawer-links a:hover {
+        color: var(--text-primary);
+      }
+
+      @media (max-width: 900px) {
+        .primary-nav {
+          display: none;
+        }
+        .menu-toggle {
+          display: inline-flex;
+        }
+      }
+
+      @media (max-width: 520px) {
+        .container {
+          padding-inline: 1rem;
+        }
+        .header-inner {
+          gap: 0.75rem;
+        }
+        .brand-mark {
+          font-size: 0.98rem;
+        }
+        .btn-header {
+          padding: 0.45rem 0.78rem;
+          font-size: 0.8rem;
+        }
+      }
+
+      /* ==========================================================================
+         SECTIONS & SHARED TYPOGRAPHY
+         ========================================================================== */
+      main section {
+        scroll-margin-top: 5rem;
+        padding-block: 4.5rem;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      main section.reveal-section {
+        transition:
+          opacity 420ms var(--ease-out),
+          transform 420ms var(--ease-out);
+      }
+
+      main section.reveal-pending {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+
+      main section.band-alt {
+        background: rgba(10, 18, 33, 0.62);
+      }
+
+      .section-header {
+        display: flex;
+        flex-direction: column;
+        gap: 0.6rem;
+        margin-bottom: 2.5rem;
+        max-width: 72ch;
+      }
+
+      .section-kicker {
+        font-family: var(--font-mono);
+        font-size: 0.8125rem;
+        color: var(--accent-hover);
+        letter-spacing: 0.02em;
+      }
+
+      .section-title {
+        margin: 0;
+        font-size: clamp(1.65rem, 2.5vw, 2.2rem);
+        font-weight: 700;
+        line-height: 1.2;
+        letter-spacing: -0.02em;
+        text-wrap: balance;
+      }
+
+      .section-lead {
+        margin: 0;
+        font-size: 1.02rem;
+        color: var(--text-secondary);
+        line-height: 1.65;
+      }
+
+      .tabular {
+        font-variant-numeric: tabular-nums;
+      }
+
+      .mono-meta {
+        font-family: var(--font-mono);
+        font-size: 0.8125rem;
+        color: var(--text-muted);
+      }
+
+      .status-text {
+        font-family: var(--font-mono);
+        font-size: 0.78rem;
+        color: var(--status-note);
+        letter-spacing: 0.01em;
+      }
+
+      .sep {
+        margin-inline: 0.45rem;
+        color: var(--text-muted);
+      }
+
+      /* ==========================================================================
+         A. HERO / INTRODUCTION
+         ========================================================================== */
+      #hero {
+        padding-block: 4.5rem 5rem;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: 3rem;
+        align-items: stretch;
+      }
+
+      .hero-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .hero-identity {
+        font-size: 0.9375rem;
+        color: var(--text-secondary);
+        margin-bottom: 0.75rem;
+        letter-spacing: 0.01em;
+      }
+
+      .hero-title {
+        margin: 0;
+        font-size: clamp(2.4rem, 4.5vw, 3.65rem);
+        font-weight: 700;
+        line-height: 1.08;
+        letter-spacing: -0.025em;
+        text-wrap: balance;
+      }
+
+      .hero-roles {
+        margin: 1rem 0 0;
+        font-size: 1.05rem;
+        font-weight: 500;
+        color: var(--accent-hover);
+        line-height: 1.5;
+      }
+
+      .hero-summary {
+        margin: 1.35rem 0 0;
+        max-width: 62ch;
+        font-size: 1.0625rem;
+        color: var(--text-secondary);
+        line-height: 1.7;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.9rem;
+        margin-top: 2rem;
+      }
+
+      .hero-social {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 1.5rem;
+        margin-top: 2rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--border-hairline);
+      }
+
+      .text-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--text-secondary);
+        min-height: 40px;
+        transition: color 180ms var(--ease-out);
+      }
+
+      .text-link:hover {
+        color: var(--accent-hover);
+      }
+
+      .hero-panel {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-lg);
+        padding: 1.75rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 1.5rem;
+      }
+
+      .hero-panel-heading {
+        margin: 0;
+        font-family: var(--font-serif);
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: var(--text-primary);
+      }
+
+      .focus-list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .focus-list li {
+        padding-bottom: 0.95rem;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .focus-list li:last-child {
+        padding-bottom: 0;
+        border-bottom: none;
+      }
+
+      .focus-label {
+        display: block;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--text-primary);
+      }
+
+      .focus-detail {
+        display: block;
+        margin-top: 0.2rem;
+        font-size: 0.875rem;
+        color: var(--text-muted);
+        line-height: 1.5;
+      }
+
+      .hero-panel-footer {
+        padding-top: 1rem;
+        border-top: 1px solid var(--border-hairline);
+        font-size: 0.8125rem;
+        color: var(--text-muted);
+      }
+
+      @media (max-width: 960px) {
+        .hero-grid {
+          grid-template-columns: 1fr;
+          gap: 2.25rem;
+        }
+      }
+
+      /* ==========================================================================
+         B. ABOUT ME
+         ========================================================================== */
+      .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+        gap: 3rem;
+        align-items: start;
+      }
+
+      .prose p {
+        margin: 0 0 1.15rem;
+        color: var(--text-secondary);
+        font-size: 1rem;
+        line-height: 1.75;
+        max-width: 68ch;
+      }
+
+      .prose p:last-child {
+        margin-bottom: 0;
+      }
+
+      .audience-box {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        padding: 1.75rem;
+      }
+
+      .audience-box h3 {
+        margin: 0 0 1rem;
+        font-size: 1.0625rem;
+        font-weight: 600;
+        color: var(--text-primary);
+      }
+
+      .clean-list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0.85rem;
+      }
+
+      .clean-list li {
+        position: relative;
+        padding-left: 1.1rem;
+        font-size: 0.9375rem;
+        color: var(--text-secondary);
+        line-height: 1.55;
+      }
+
+      .clean-list li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.58rem;
+        width: 5px;
+        height: 5px;
+        border-radius: 1px;
+        background: var(--accent);
+      }
+
+      @media (max-width: 880px) {
+        .about-grid {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+      }
+
+      /* ==========================================================================
+         C. PROFESSIONAL EXPERIENCE TIMELINE
+         ========================================================================== */
+      .timeline {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 1.75rem;
+        padding-left: 1.75rem;
+      }
+
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 0.35rem;
+        top: 0.65rem;
+        bottom: 0.65rem;
+        width: 1px;
+        background: var(--border-strong);
+      }
+
+      .timeline-entry {
+        position: relative;
+        background: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        padding: 1.75rem;
+      }
+
+      .timeline-entry::before {
+        content: "";
+        position: absolute;
+        left: -1.72rem;
+        top: 2rem;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: var(--bg-canvas);
+        border: 2px solid var(--accent);
+      }
+
+      .timeline-entry.is-incoming::before {
+        border-color: var(--status-note);
+      }
+
+      .timeline-top {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 0.5rem 1.5rem;
+        margin-bottom: 0.35rem;
+      }
+
+      .timeline-role {
+        margin: 0;
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--text-primary);
+      }
+
+      .timeline-org {
+        font-size: 1rem;
+        font-weight: 500;
+        color: var(--accent-hover);
+        margin-bottom: 0.85rem;
+      }
+
+      .timeline-summary {
+        margin: 0 0 1rem;
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+        line-height: 1.65;
+      }
+
+      .timeline-points {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.55rem 1.75rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .timeline-points li {
+        position: relative;
+        padding-left: 1rem;
+        font-size: 0.9125rem;
+        color: var(--text-secondary);
+        line-height: 1.5;
+      }
+
+      .timeline-points li::before {
+        content: "–";
+        position: absolute;
+        left: 0;
+        color: var(--text-muted);
+      }
+
+      .timeline-footnote {
+        margin-top: 1.15rem;
+        padding-top: 1rem;
+        border-top: 1px solid var(--border-hairline);
+        font-size: 0.875rem;
+        color: var(--text-secondary);
+      }
+
+      @media (max-width: 720px) {
+        .timeline {
+          padding-left: 1.25rem;
+        }
+        .timeline-entry::before {
+          left: -1.22rem;
+        }
+        .timeline-points {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ==========================================================================
+         D. FEATURED & ADDITIONAL PROJECTS
+         ========================================================================== */
+      .projects-toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-bottom: 2rem;
+      }
+
+      .filter-group {
+        display: inline-flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+        padding: 0.25rem;
+        background: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-sm);
+      }
+
+      .filter-btn {
+        background: transparent;
+        border: none;
+        border-radius: 4px;
+        padding: 0.45rem 0.9rem;
+        min-height: 36px;
+        font-size: 0.8125rem;
+        font-weight: 500;
+        color: var(--text-secondary);
+        cursor: pointer;
+        white-space: nowrap;
+        transition:
+          background-color 160ms var(--ease-out),
+          color 160ms var(--ease-out);
+      }
+
+      .filter-btn:hover {
+        color: var(--text-primary);
+      }
+
+      .filter-btn.is-active {
+        background: var(--accent);
+        color: var(--accent-ink);
+        font-weight: 600;
+      }
+
+      .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.5rem;
+      }
+
+      .project-card {
+        display: flex;
+        flex-direction: column;
+        background: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        transition:
+          border-color 200ms var(--ease-out),
+          transform 200ms var(--ease-out);
+      }
+
+      .project-card:hover {
+        border-color: var(--border-strong);
+        transform: translateY(-2px);
+      }
+
+      .project-card.is-hidden {
+        display: none;
+      }
+
+      /* CSS / SVG Architectural Illustrations (Zero fabricated screenshots) */
+      .project-visual {
+        position: relative;
+        height: 156px;
+        background:
+          linear-gradient(180deg, rgba(94, 144, 242, 0.06), rgba(7, 13, 24, 0.25)),
+          var(--bg-diagram);
+        border-bottom: 1px solid var(--border-hairline);
+        padding: 1rem 1.25rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .visual-caption {
+        font-family: var(--font-mono);
+        font-size: 0.72rem;
+        color: var(--text-muted);
+        letter-spacing: 0.02em;
+      }
+
+      .visual-diagram {
+        width: 100%;
+        height: 92px;
+        display: block;
+      }
+
+      .project-body {
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        gap: 0.9rem;
+      }
+
+      .project-meta {
+        font-family: var(--font-mono);
+        font-size: 0.76rem;
+        color: var(--status-note);
+      }
+
+      .project-title {
+        margin: 0;
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--text-primary);
+        line-height: 1.3;
+      }
+
+      .project-block {
+        margin: 0;
+        font-size: 0.9rem;
+        color: var(--text-secondary);
+        line-height: 1.58;
+      }
+
+      .project-block strong {
+        color: var(--text-primary);
+        font-weight: 600;
+      }
+
+      .project-features {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+      }
+
+      .project-features li {
+        position: relative;
+        padding-left: 0.95rem;
+        font-size: 0.855rem;
+        color: var(--text-secondary);
+        line-height: 1.45;
+      }
+
+      .project-features li::before {
+        content: "·";
+        position: absolute;
+        left: 0.15rem;
+        color: var(--accent-hover);
+        font-weight: 700;
+      }
+
+      .project-disclaimer {
+        margin: 0;
+        padding-top: 0.65rem;
+        border-top: 1px solid var(--border-hairline);
+        font-size: 0.8rem;
+        color: var(--status-note);
+        line-height: 1.45;
+      }
+
+      .project-tech {
+        margin-top: auto;
+        padding-top: 0.75rem;
+        border-top: 1px solid var(--border-hairline);
+        font-family: var(--font-mono);
+        font-size: 0.78rem;
+        color: var(--text-muted);
+        line-height: 1.55;
+      }
+
+      .project-footer {
+        padding-top: 0.35rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .secondary-projects-wrap {
+        margin-top: 2.75rem;
+        padding-top: 2.25rem;
+        border-top: 1px solid var(--border-hairline);
+      }
+
+      .secondary-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .secondary-title {
+        margin: 0;
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: var(--text-primary);
+      }
+
+      .compact-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.5rem;
+      }
+
+      .compact-grid.is-collapsed {
+        display: none;
+      }
+
+      @media (max-width: 1024px) {
+        .projects-grid,
+        .compact-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 680px) {
+        .projects-grid,
+        .compact-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ==========================================================================
+         E. RESEARCH & F. EDUCATION
+         ========================================================================== */
+      .research-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+        gap: 2rem;
+        align-items: start;
+      }
+
+      .surface-card {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        padding: 1.75rem;
+      }
+
+      .surface-card h3 {
+        margin: 0 0 0.75rem;
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: var(--text-primary);
+      }
+
+      .surface-card p {
+        margin: 0 0 1rem;
+        font-size: 0.95rem;
+        color: var(--text-secondary);
+        line-height: 1.68;
+      }
+
+      .surface-card p:last-child {
+        margin-bottom: 0;
+      }
+
+      .distinction-list {
+        margin-top: 1.25rem;
+        padding-top: 1.15rem;
+        border-top: 1px solid var(--border-hairline);
+        display: grid;
+        gap: 0.85rem;
+      }
+
+      .distinction-item strong {
+        display: block;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--text-primary);
+        margin-bottom: 0.2rem;
+      }
+
+      .distinction-item span {
+        display: block;
+        font-size: 0.875rem;
+        color: var(--text-secondary);
+        line-height: 1.5;
+      }
+
+      .interest-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem 1.25rem;
+        margin: 1rem 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .interest-grid li {
+        padding-bottom: 0.65rem;
+        border-bottom: 1px solid var(--border-hairline);
+        font-size: 0.925rem;
+        color: var(--text-secondary);
+      }
+
+      .edu-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.5rem;
+      }
+
+      .edu-card {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        padding: 1.65rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.6rem;
+      }
+
+      .edu-degree {
+        margin: 0;
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: var(--text-primary);
+        line-height: 1.35;
+      }
+
+      .edu-school {
+        margin: 0;
+        font-size: 0.95rem;
+        color: var(--accent-hover);
+        font-weight: 500;
+      }
+
+      .edu-detail {
+        margin-top: auto;
+        padding-top: 0.85rem;
+        border-top: 1px solid var(--border-hairline);
+        font-family: var(--font-mono);
+        font-size: 0.825rem;
+        color: var(--text-secondary);
+      }
+
+      @media (max-width: 900px) {
+        .research-layout,
+        .edu-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 520px) {
+        .interest-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ==========================================================================
+         G. TECHNICAL SKILLS & H. TEACHING INTERESTS
+         ========================================================================== */
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.5rem;
+      }
+
+      .skill-group {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        padding: 1.6rem;
+      }
+
+      .skill-group h3 {
+        margin: 0 0 1rem;
+        padding-bottom: 0.7rem;
+        border-bottom: 1px solid var(--border-hairline);
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: var(--text-primary);
+      }
+
+      .skill-items {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.65rem;
+      }
+
+      .skill-items li {
+        font-size: 0.925rem;
+        color: var(--text-secondary);
+        line-height: 1.5;
+      }
+
+      .skill-note {
+        display: block;
+        font-family: var(--font-mono);
+        font-size: 0.76rem;
+        color: var(--text-muted);
+        margin-top: 0.15rem;
+      }
+
+      .teaching-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.25rem;
+      }
+
+      .teaching-item {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        padding: 1.35rem 1.5rem;
+      }
+
+      .teaching-item h3 {
+        margin: 0 0 0.4rem;
+        font-size: 1.02rem;
+        font-weight: 600;
+        color: var(--text-primary);
+      }
+
+      .teaching-item p {
+        margin: 0;
+        font-size: 0.875rem;
+        color: var(--text-muted);
+        line-height: 1.55;
+      }
+
+      @media (max-width: 960px) {
+        .skills-grid,
+        .teaching-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 620px) {
+        .skills-grid,
+        .teaching-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ==========================================================================
+         I. CERTIFICATIONS & ACHIEVEMENTS / J. FREELANCE SERVICES
+         ========================================================================== */
+      .credentials-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem;
+      }
+
+      .credential-item {
+        padding-bottom: 1rem;
+        margin-bottom: 1rem;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .credential-item:last-child {
+        padding-bottom: 0;
+        margin-bottom: 0;
+        border-bottom: none;
+      }
+
+      .credential-title {
+        margin: 0 0 0.25rem;
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--text-primary);
+      }
+
+      .credential-sub {
+        margin: 0;
+        font-size: 0.875rem;
+        color: var(--text-secondary);
+      }
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.5rem;
+      }
+
+      .service-card {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        padding: 1.6rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.7rem;
+      }
+
+      .service-index {
+        font-family: var(--font-mono);
+        font-size: 0.78rem;
+        color: var(--accent-hover);
+      }
+
+      .service-title {
+        margin: 0;
+        font-size: 1.08rem;
+        font-weight: 700;
+        color: var(--text-primary);
+      }
+
+      .service-desc {
+        margin: 0;
+        font-size: 0.9rem;
+        color: var(--text-secondary);
+        line-height: 1.6;
+      }
+
+      .service-action {
+        margin-top: auto;
+        padding-top: 0.65rem;
+      }
+
+      @media (max-width: 960px) {
+        .services-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 720px) {
+        .credentials-grid,
+        .services-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ==========================================================================
+         K. CONTACT
+         ========================================================================== */
+      .contact-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.25fr);
+        gap: 2.25rem;
+        align-items: start;
+      }
+
+      .contact-channel {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        padding-block: 1rem;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .contact-channel:first-child {
+        padding-top: 0;
+      }
+
+      .contact-channel:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+      }
+
+      .channel-label {
+        font-family: var(--font-mono);
+        font-size: 0.78rem;
+        color: var(--text-muted);
+      }
+
+      .channel-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+      }
+
+      .channel-value {
+        font-size: 0.975rem;
+        font-weight: 500;
+        color: var(--text-primary);
+        overflow-wrap: anywhere;
+        word-break: break-word;
+      }
+
+      .channel-value:hover {
+        color: var(--accent-hover);
+      }
+
+      .contact-form {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        padding: 1.85rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.15rem;
+      }
+
+      .form-row {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+      }
+
+      .field {
+        display: flex;
+        flex-direction: column;
+        gap: 0.45rem;
+      }
+
+      .field label {
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--text-secondary);
+      }
+
+      .field input,
+      .field textarea {
+        width: 100%;
+        background: var(--bg-diagram);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        padding: 0.7rem 0.85rem;
+        font-size: 0.9375rem;
+        color: var(--text-primary);
+        transition: border-color 160ms var(--ease-out);
+      }
+
+      .field input:focus,
+      .field textarea:focus {
+        outline: none;
+        border-color: var(--accent);
+      }
+
+      .field textarea {
+        min-height: 132px;
+        resize: vertical;
+      }
+
+      .form-note {
+        margin: 0;
+        padding: 0.85rem 1rem;
+        background: var(--accent-wash);
+        border: 1px solid rgba(94, 144, 242, 0.25);
+        border-radius: var(--radius-sm);
+        font-size: 0.84rem;
+        color: var(--text-secondary);
+        line-height: 1.55;
+      }
+
+      .form-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.85rem;
+      }
+
+      .form-feedback {
+        margin: 0;
+        font-size: 0.875rem;
+        color: var(--accent-hover);
+        line-height: 1.5;
+        min-height: 1.4em;
+      }
+
+      .form-feedback.is-error {
+        color: #f39a9a;
+      }
+
+      @media (max-width: 880px) {
+        .contact-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 560px) {
+        .form-row {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ==========================================================================
+         FOOTER
+         ========================================================================== */
+      .site-footer {
+        padding-block: 2.5rem;
+        background: var(--bg-canvas);
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.25rem;
+      }
+
+      .footer-brand {
+        font-size: 0.9375rem;
+        font-weight: 600;
+        color: var(--text-primary);
+      }
+
+      .footer-note {
+        margin: 0.3rem 0 0;
+        font-size: 0.8125rem;
+        color: var(--text-muted);
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 1.25rem;
+        font-size: 0.875rem;
+        color: var(--text-secondary);
+      }
+
+      .footer-links a:hover {
+        color: var(--accent-hover);
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- =======================================================================
+         TOP BAR NAVIGATION (3 ZONES: BRAND | LINKS | PRIMARY ACTION)
+         ======================================================================= -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#hero" class="brand-mark">Thamiz Amudhan</a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#research" class="nav-link">Research</a>
+          <a href="#skills" class="nav-link">Skills</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary btn-header">Contact Me</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="Toggle navigation menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+        <div class="mobile-drawer-links">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#credentials">Certifications</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- =====================================================================
+           A. HERO / INTRODUCTION
+           ===================================================================== -->
+      <section id="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="hero-identity">Thamizhamudhan K. (Thamiz Amudhan)</div>
+            <h1 class="hero-title">Thamiz Amudhan</h1>
+            <p class="hero-roles">
+              Data Engineer | AI &amp; Data Engineering | Incoming Assistant Professor | PhD Research Scholar
+            </p>
+            <p class="hero-summary">
+              I am a Data Engineer with enterprise ETL experience, an incoming Assistant Professor, and a part-time PhD research scholar exploring Generative AI and human-centred intelligent systems. My work connects reliable production data platforms with applied AI prototypes and academic teaching.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+
+            <div class="hero-social">
+              <a
+                href="https://github.com/tk1573-sys"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+                GitHub (tk1573-sys)
+              </a>
+              <a
+                href="https://www.linkedin.com/in/thamizamudhan-k-a439141b1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+                LinkedIn
+              </a>
+              <a href="mailto:thamizamudhan0631@gmail.com" class="text-link">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                thamizamudhan0631@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-panel" aria-label="Current roles and academic overview">
+            <div>
+              <h2 class="hero-panel-heading">Practice &amp; Academic Trajectory</h2>
+            </div>
+            <ul class="focus-list">
+              <li>
+                <span class="focus-label">Enterprise Data Engineering</span>
+                <span class="focus-detail">
+                  Data Engineer / ETL Developer at TCS supporting Qantas Airways domains with IBM DataStage, SQL, Teradata, and Oracle.
+                </span>
+              </li>
+              <li>
+                <span class="focus-label">Incoming Faculty Appointment</span>
+                <span class="focus-detail">
+                  Incoming Assistant Professor at Dayananda Sagar University, Bengaluru (onboarding scheduled 4 January 2027).
+                </span>
+              </li>
+              <li>
+                <span class="focus-label">Doctoral Research (Ongoing)</span>
+                <span class="focus-detail">
+                  Part-time PhD scholar in Computer Science &amp; Engineering at Shiv Nadar University Chennai, focusing on Generative AI and human-centred systems.
+                </span>
+              </li>
+              <li>
+                <span class="focus-label">Applied AI &amp; Software Prototypes</span>
+                <span class="focus-detail">
+                  Building evidence-grounded retrieval tools, NLP prototypes, and personal productivity web applications.
+                </span>
+              </li>
+            </ul>
+            <div class="hero-panel-footer">
+              M.Tech Data Science (SRM Institute, 8.46/10) · B.E. ECE (Anna University, 7.23/10)
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           B. ABOUT ME
+           ===================================================================== -->
+      <section id="about" class="band-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">01. Background &amp; Perspective</span>
+            <h2 class="section-title">From Enterprise Data Pipelines to AI Engineering &amp; Teaching</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="prose">
+              <p>
+                My professional foundation was built in enterprise data engineering. Working at Tata Consultancy Services on Qantas Airways data domains, I learned what it takes to keep complex analytical ecosystems reliable—designing and maintaining parallel ETL pipelines in IBM DataStage, tuning SQL across Teradata and Oracle, automating operational checks with Unix shell scripting, and supporting production releases where accuracy and reconciliation matter every day.
+              </p>
+              <p>
+                Alongside enterprise delivery, I pursued an M.Tech in Data Science at SRM Institute and began building end-to-end software prototypes with Python, FastAPI, Streamlit, React, and modern NLP models. Projects like PolicyX and AI Emotional Wellness Buddy grew out of a desire to connect structured data discipline with transparent, human-centred AI interfaces.
+              </p>
+              <p>
+                Today, that trajectory brings together engineering, teaching, and research. I am pursuing a part-time PhD in Computer Science and Engineering at Shiv Nadar University Chennai—exploring Generative AI and multimodal human-centred intelligent systems—and preparing to join Dayananda Sagar University, Bengaluru as an incoming Assistant Professor in January 2027.
+              </p>
+            </div>
+
+            <div class="audience-box">
+              <h3>Who I Collaborate With &amp; Support</h3>
+              <ul class="clean-list">
+                <li>
+                  <strong>Universities &amp; Academic Institutions</strong> seeking faculty grounded in practical enterprise data engineering and applied AI.
+                </li>
+                <li>
+                  <strong>Students</strong> learning SQL, Python programming, database management systems, data warehousing, and AI/ML fundamentals.
+                </li>
+                <li>
+                  <strong>Recruiters &amp; Engineering Teams</strong> looking for Data Engineering, ETL architecture, and AI application development skills.
+                </li>
+                <li>
+                  <strong>Freelance Clients</strong> needing SQL optimization, ETL support, Python automation, web applications, or AI/ML prototypes.
+                </li>
+                <li>
+                  <strong>Researchers &amp; Collaborators</strong> exploring Generative AI, multimodal AI, and human-centred intelligent systems.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           C. PROFESSIONAL EXPERIENCE
+           ===================================================================== -->
+      <section id="experience">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">02. Experience Timeline</span>
+            <h2 class="section-title">Enterprise Delivery &amp; Incoming Academic Appointment</h2>
+            <p class="section-lead">
+              Verified industry experience in airline enterprise data systems alongside a scheduled academic faculty appointment.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <!-- Incoming DSU Appointment -->
+            <article class="timeline-entry is-incoming">
+              <div class="timeline-top">
+                <h3 class="timeline-role">Incoming Assistant Professor — CS Cluster, School of Engineering</h3>
+                <span class="status-text tabular">Incoming Appointment · Onboarding 4 January 2027</span>
+              </div>
+              <div class="timeline-org">Dayananda Sagar University (DSU), Bengaluru</div>
+              <p class="timeline-summary">
+                Appointed to join the Computer Science Cluster, School of Engineering as an Assistant Professor. Scheduled onboarding is 4 January 2027; this role has not yet commenced and is listed strictly as an incoming academic appointment.
+              </p>
+            </article>
+
+            <!-- TCS Experience -->
+            <article class="timeline-entry">
+              <div class="timeline-top">
+                <h3 class="timeline-role">Data Engineer / ETL Developer</h3>
+                <span class="mono-meta tabular">May 2022 onwards</span>
+              </div>
+              <div class="timeline-org">Tata Consultancy Services (TCS) · Client: Qantas Airways</div>
+              <p class="timeline-summary">
+                Enterprise data engineering and production support across Qantas Airways Finance BI, Payments, Credit Card, and Corporate domains.
+              </p>
+              <ul class="timeline-points">
+                <li>IBM DataStage ETL pipeline development and ongoing maintenance</li>
+                <li>Monitoring and supporting 60+ dependent parallel DataStage jobs</li>
+                <li>SQL development and query performance tuning across Teradata and Oracle</li>
+                <li>Unix Shell Scripting and operational workflow automation</li>
+                <li>Data reconciliation and duplicate detection across business feeds</li>
+                <li>Production support, incident troubleshooting, and root cause analysis</li>
+                <li>ServiceNow incident and change management workflows</li>
+                <li>Release support, knowledge transfer, and team mentoring</li>
+              </ul>
+              <div class="timeline-footnote">
+                <strong>Verified Recognition:</strong> Two TCS On-the-Spot Awards · Three Best Team Awards.
+              </div>
+            </article>
+
+            <!-- Previous Employment Note -->
+            <article class="timeline-entry">
+              <div class="timeline-top">
+                <h3 class="timeline-role">Earlier Industry Experience</h3>
+                <span class="mono-meta">Dates &amp; role specifics omitted pending resume verification</span>
+              </div>
+              <div class="timeline-org">Hashtag Globalsolutions · Qantam Leap</div>
+              <p class="timeline-summary">
+                Previous employment includes roles with Hashtag Globalsolutions and Qantam Leap. Detailed timelines, project scope, and responsibilities are intentionally withheld until verified directly against resume records.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           D. FEATURED PROJECTS & ADDITIONAL PROJECTS
+           ===================================================================== -->
+      <section id="projects" class="band-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">03. Selected Work</span>
+            <h2 class="section-title">Featured Prototypes, Tools &amp; Engineering Projects</h2>
+            <p class="section-lead">
+              Each project is labeled accurately by its current maturity stage—proof of concept, academic prototype, collaborative team project, or personal productivity application.
+            </p>
+          </div>
+
+          <div class="projects-toolbar">
+            <div class="filter-group" role="group" aria-label="Filter featured projects by category">
+              <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Featured (3)</button>
+              <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI &amp; NLP</button>
+              <button type="button" class="filter-btn" data-filter="apps" aria-pressed="false">Web &amp; Productivity</button>
+            </div>
+            <span class="mono-meta" id="filter-status" aria-live="polite">Showing 3 featured projects · Architectural diagrams depict system structure</span>
+          </div>
+
+          <!-- ROW 1: 3 FEATURED PROJECT CARDS -->
+          <div class="projects-grid" id="featured-grid">
+            <!-- Project 1: PolicyX -->
+            <article class="project-card" data-category="ai">
+              <div class="project-visual">
+                <span class="visual-caption">Document Intelligence Flow · Proof of Concept</span>
+                <svg class="visual-diagram" viewBox="0 0 320 96" fill="none" role="img" aria-label="PolicyX architecture diagram: document ingestion into OCR and TF-IDF retrieval with diff comparison, outputting evidence-grounded answers in a FastAPI and Streamlit interface">
+                  <title>PolicyX Document Intelligence Architecture</title>
+                  <rect x="8" y="18" width="76" height="60" rx="5" fill="#0f1a2e" stroke="rgba(148,163,184,0.35)" />
+                  <line x1="20" y1="34" x2="72" y2="34" stroke="#5e90f2" stroke-width="2" />
+                  <line x1="20" y1="46" x2="64" y2="46" stroke="rgba(183,196,216,0.55)" stroke-width="2" />
+                  <line x1="20" y1="58" x2="56" y2="58" stroke="rgba(183,196,216,0.4)" stroke-width="2" />
+                  <path d="M88 48 H114" stroke="#5e90f2" stroke-width="1.75" stroke-dasharray="3 3" />
+                  <rect x="118" y="12" width="84" height="72" rx="5" fill="#13223b" stroke="#5e90f2" />
+                  <text x="160" y="38" fill="#eef2f8" font-family="monospace" font-size="9.5" text-anchor="middle">OCR + TF-IDF</text>
+                  <text x="160" y="54" fill="#b7c4d8" font-family="monospace" font-size="9" text-anchor="middle">Retrieval</text>
+                  <text x="160" y="68" fill="#d8b572" font-family="monospace" font-size="9" text-anchor="middle">Diff Check</text>
+                  <path d="M206 48 H232" stroke="#5e90f2" stroke-width="1.75" stroke-dasharray="3 3" />
+                  <rect x="236" y="18" width="76" height="60" rx="5" fill="#0f1a2e" stroke="rgba(148,163,184,0.35)" />
+                  <text x="274" y="42" fill="#eef2f8" font-family="monospace" font-size="9" text-anchor="middle">Evidence Q&amp;A</text>
+                  <text x="274" y="58" fill="#a7b8d4" font-family="monospace" font-size="8.5" text-anchor="middle">FastAPI UI</text>
+                </svg>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">Proof of Concept · Local Deployment</div>
+                <h3 class="project-title">PolicyX</h3>
+                <p class="project-block">
+                  <strong>Problem:</strong> Policy documents are difficult to search, compare, and interpret when multiple versions and historical revisions exist.
+                </p>
+                <p class="project-block">
+                  <strong>Developed:</strong> A locally deployable policy-intelligence proof of concept combining document parsing, OCR fallback, TF-IDF retrieval, evidence-grounded Q&amp;A, and policy comparison, with automated tests and documented retrieval checks.
+                </p>
+                <ul class="project-features">
+                  <li>Document processing with OCR fallback</li>
+                  <li>TF-IDF retrieval &amp; evidence-grounded answers</li>
+                  <li>Multi-version policy comparison workflow</li>
+                  <li>Automated tests and documented retrieval checks</li>
+                </ul>
+                <div class="project-tech">
+                  Python · FastAPI · Streamlit · TF-IDF · OCR Fallback
+                </div>
+                <div class="project-footer">
+                  <a
+                    href="https://github.com/tk1573-sys/policyx-global"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-quiet"
+                  >
+                    View on GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: AI Emotional Wellness Buddy -->
+            <article class="project-card" data-category="ai">
+              <div class="project-visual">
+                <span class="visual-caption">Longitudinal Emotion Trend · Academic Prototype</span>
+                <svg class="visual-diagram" viewBox="0 0 320 96" fill="none" role="img" aria-label="AI Emotional Wellness Buddy diagram showing longitudinal emotion trend points connected to NLP classification, explainable insights, and safety-routing workflows">
+                  <title>AI Emotional Wellness Buddy Workflow Diagram</title>
+                  <line x1="20" y1="74" x2="220" y2="74" stroke="rgba(148,163,184,0.35)" stroke-width="1" />
+                  <line x1="20" y1="48" x2="220" y2="48" stroke="rgba(148,163,184,0.2)" stroke-dasharray="3 3" />
+                  <line x1="20" y1="22" x2="220" y2="22" stroke="rgba(148,163,184,0.2)" stroke-dasharray="3 3" />
+                  <polyline
+                    points="24,62 62,50 100,56 138,34 176,40 214,26"
+                    stroke="#5e90f2"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="62" cy="50" r="3" fill="#7ca7fa" />
+                  <circle cx="138" cy="34" r="3" fill="#7ca7fa" />
+                  <circle cx="214" cy="26" r="3.5" fill="#d8b572" />
+                  <rect x="234" y="16" width="78" height="64" rx="5" fill="#0f1a2e" stroke="rgba(216,181,114,0.5)" />
+                  <text x="273" y="38" fill="#eef2f8" font-family="monospace" font-size="9" text-anchor="middle">NLP + Risk</text>
+                  <text x="273" y="53" fill="#b7c4d8" font-family="monospace" font-size="8.5" text-anchor="middle">Explainable</text>
+                  <text x="273" y="67" fill="#d8b572" font-family="monospace" font-size="8.5" text-anchor="middle">Safety Route</text>
+                </svg>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">Academic Prototype · Not Clinically Validated</div>
+                <h3 class="project-title">AI Emotional Wellness Buddy</h3>
+                <p class="project-block">
+                  <strong>Problem:</strong> Individual messages in isolation rarely capture meaningful emotional patterns over time for personal reflection.
+                </p>
+                <p class="project-block">
+                  <strong>Developed:</strong> An integrated emotional wellness prototype featuring NLP emotion classification, longitudinal tracking, risk estimation, forecasting, explainability-oriented insights, and safety-routing workflows.
+                </p>
+                <ul class="project-features">
+                  <li>DistilRoBERTa &amp; BART emotion classification</li>
+                  <li>Longitudinal pattern tracking &amp; trend forecasting</li>
+                  <li>Risk estimation &amp; explainability-oriented insights</li>
+                  <li>Structured safety-routing support workflows</li>
+                </ul>
+                <p class="project-disclaimer">
+                  Academic prototype only — not a clinically validated medical product or diagnostic tool.
+                </p>
+                <div class="project-tech">
+                  Python · FastAPI · SQLite · Streamlit · React/Next.js · DistilRoBERTa · BART
+                </div>
+                <div class="project-footer">
+                  <a
+                    href="https://github.com/tk1573-sys/AI-wellness-Buddy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-quiet"
+                  >
+                    View on GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: Thamizh's Life Command Centre -->
+            <article class="project-card" data-category="apps">
+              <div class="project-visual">
+                <span class="visual-caption">Unified Planning PWA · Mobile-First Interface</span>
+                <svg class="visual-diagram" viewBox="0 0 320 96" fill="none" role="img" aria-label="Thamizh's Life Command Centre modular workspace diagram combining Career and PhD planning, Learning and Certifications, Task tracking, and PWA access">
+                  <title>Thamizh's Life Command Centre Workspace Structure</title>
+                  <rect x="16" y="14" width="132" height="30" rx="4" fill="#0f1a2e" stroke="rgba(148,163,184,0.35)" />
+                  <text x="82" y="33" fill="#eef2f8" font-family="monospace" font-size="9" text-anchor="middle">Career &amp; PhD Plan</text>
+                  <rect x="160" y="14" width="144" height="30" rx="4" fill="#13223b" stroke="#5e90f2" />
+                  <text x="232" y="33" fill="#eef2f8" font-family="monospace" font-size="9" text-anchor="middle">Learning &amp; Certs</text>
+                  <rect x="16" y="52" width="190" height="30" rx="4" fill="#0f1a2e" stroke="rgba(148,163,184,0.35)" />
+                  <text x="111" y="71" fill="#b7c4d8" font-family="monospace" font-size="9" text-anchor="middle">Task &amp; Project Tracker</text>
+                  <rect x="218" y="52" width="86" height="30" rx="4" fill="#0f1a2e" stroke="rgba(148,163,184,0.35)" />
+                  <text x="261" y="71" fill="#d8b572" font-family="monospace" font-size="9" text-anchor="middle">Mobile PWA</text>
+                </svg>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">Productivity Application · Mobile-First PWA</div>
+                <h3 class="project-title">Thamizh's Life Command Centre</h3>
+                <p class="project-block">
+                  <strong>Problem:</strong> Career development, learning roadmaps, project tasks, and academic planning often fragment across disconnected tools.
+                </p>
+                <p class="project-block">
+                  <strong>Developed:</strong> A mobile-first productivity Progressive Web App consolidating career planning, learning, task management, certification planning, and PhD organization into a single interface.
+                </p>
+                <ul class="project-features">
+                  <li>Career, learning, and certification planning modules</li>
+                  <li>Task management and PhD milestone organization</li>
+                  <li>Mobile-first responsive Progressive Web App</li>
+                </ul>
+                <div class="project-tech">
+                  React · Vite · Progressive Web App (PWA)
+                </div>
+                <div class="project-footer">
+                  <a
+                    href="https://github.com/tk1573-sys/thamizh-app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-quiet"
+                  >
+                    View on GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- ROW 2: ADDITIONAL & ACADEMIC PROJECTS -->
+          <div class="secondary-projects-wrap">
+            <div class="secondary-header">
+              <div>
+                <h3 class="secondary-title">Additional &amp; Academic Projects</h3>
+              </div>
+              <button
+                type="button"
+                class="btn btn-quiet"
+                id="toggle-additional-btn"
+                aria-expanded="true"
+                aria-controls="additional-projects-grid"
+              >
+                Hide Additional Projects
+              </button>
+            </div>
+
+            <div class="compact-grid" id="additional-projects-grid">
+              <!-- Thamizh Life Coach -->
+              <article class="project-card">
+                <div class="project-body">
+                  <div class="project-meta">Desktop Prototype · Python / Windows</div>
+                  <h4 class="project-title">Thamizh Life Coach</h4>
+                  <p class="project-block">
+                    <strong>Problem:</strong> Desktop users often rely on scattered utilities for reminders, voice prompts, and private personal notes.
+                  </p>
+                  <p class="project-block">
+                    <strong>Developed:</strong> A Python-based Windows desktop personal assistant prototype featuring scheduled reminders, text-to-speech output, AI chat, and encrypted local data storage.
+                  </p>
+                  <div class="project-tech">
+                    Python · Windows Desktop · Text-to-Speech · Local Encryption
+                  </div>
+                  <div class="project-footer">
+                    <a
+                      href="https://github.com/tk1573-sys/thamizh-life-coach"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-quiet"
+                    >
+                      View on GitHub
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Personal Analytics Platform -->
+              <article class="project-card">
+                <div class="project-body">
+                  <div class="project-meta">Analytics Project · Python &amp; BI</div>
+                  <h4 class="project-title">Personal Analytics Platform</h4>
+                  <p class="project-block">
+                    <strong>Problem:</strong> Personal metrics stored across spreadsheets are hard to review without structured KPI summaries and dashboards.
+                  </p>
+                  <p class="project-block">
+                    <strong>Developed:</strong> A Python and Excel-based personal analytics project structured around dashboards, KPI reporting, and Power BI-oriented analytical modeling.
+                  </p>
+                  <div class="project-tech">
+                    Python · Excel · KPI Reporting · Power BI Analytics
+                  </div>
+                  <div class="project-footer">
+                    <a
+                      href="https://github.com/tk1573-sys/tracker"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-quiet"
+                    >
+                      View on GitHub
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- UG IoT Attendance Project -->
+              <article class="project-card">
+                <div class="project-body">
+                  <div class="project-meta">UG Collaborative Team Project · Hardware + ML</div>
+                  <h4 class="project-title">Intelligent Classroom Attendance Using Face Detection Through IoT</h4>
+                  <p class="project-block">
+                    <strong>Problem:</strong> Manual classroom attendance tracking is time-consuming and prone to manual recording errors.
+                  </p>
+                  <p class="project-block">
+                    <strong>Collaborative Team Work:</strong> An undergraduate team project exploring automated classroom attendance using face detection and IoT hardware integration.
+                  </p>
+                  <div class="project-tech">
+                    MATLAB · Image Processing · SVM · Arduino · GSM
+                  </div>
+                  <div class="project-footer">
+                    <a
+                      href="https://github.com/tk1573-sys"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-quiet"
+                    >
+                      GitHub Profile
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           E. RESEARCH
+           ===================================================================== -->
+      <section id="research">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">04. Doctoral Research</span>
+            <h2 class="section-title">Ongoing PhD Research &amp; Proposed Directions</h2>
+            <p class="section-lead">
+              Part-time PhD research scholar in Computer Science and Engineering at Shiv Nadar University Chennai (ongoing since 2026).
+            </p>
+          </div>
+
+          <div class="research-layout">
+            <div class="surface-card">
+              <div class="status-text" style="margin-bottom: 0.65rem;">Ongoing Doctoral Study · Shiv Nadar University Chennai</div>
+              <h3>Human-Centred Generative &amp; Multimodal AI Systems</h3>
+              <p>
+                My evolving PhD research direction investigates personalized AI systems designed for communication-limited individuals, including special-needs children, by examining how potential wearable, behavioural, visual, and speech-related signals can work together in supportive, explainable workflows.
+              </p>
+
+              <div class="distinction-list">
+                <div class="distinction-item">
+                  <strong>Proposed &amp; Ongoing Research Directions</strong>
+                  <span>
+                    Conceptualizing multimodal signal integration, personalized adaptation, and human-centred explainability frameworks for assistive communication support.
+                  </span>
+                </div>
+                <div class="distinction-item">
+                  <strong>Implementation &amp; Publication Status</strong>
+                  <span>
+                    This research is currently ongoing. No academic papers have been submitted or published yet, and proposed research directions should be understood distinctly from completed software prototypes or validated clinical results.
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="surface-card">
+              <h3>Research Interest Areas</h3>
+              <p>Core themes shaping my doctoral inquiry and technical reading:</p>
+              <ul class="interest-grid">
+                <li>Generative AI</li>
+                <li>Multimodal AI</li>
+                <li>Human-Centred AI</li>
+                <li>Healthcare Analytics</li>
+                <li>Wearable Computing</li>
+                <li>Explainable AI</li>
+                <li>Behavioural Analytics</li>
+                <li>Personalized Intelligent Systems</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           F. EDUCATION
+           ===================================================================== -->
+      <section id="education" class="band-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">05. Academic Background</span>
+            <h2 class="section-title">Education</h2>
+          </div>
+
+          <div class="edu-grid">
+            <article class="edu-card">
+              <span class="status-text">Ongoing · Since 2026</span>
+              <h3 class="edu-degree">PhD — Computer Science and Engineering (Generative AI)</h3>
+              <p class="edu-school">Shiv Nadar University Chennai</p>
+              <div class="edu-detail tabular">Part-time Research Scholar · In Progress</div>
+            </article>
+
+            <article class="edu-card">
+              <span class="mono-meta tabular">Completed 2026</span>
+              <h3 class="edu-degree">M.Tech — Data Science</h3>
+              <p class="edu-school">SRM Institute</p>
+              <div class="edu-detail tabular">Final CGPA: 8.46 / 10</div>
+            </article>
+
+            <article class="edu-card">
+              <span class="mono-meta tabular">2016 – 2020</span>
+              <h3 class="edu-degree">B.E. — Electronics and Communication Engineering</h3>
+              <p class="edu-school">Jerusalem Engineering College, Anna University</p>
+              <div class="edu-detail tabular">Final CGPA: 7.23 / 10</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           G. TECHNICAL SKILLS
+           ===================================================================== -->
+      <section id="skills">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">06. Capabilities</span>
+            <h2 class="section-title">Technical Skills &amp; Platforms</h2>
+            <p class="section-lead">
+              Organized by engineering domain, distinguishing daily production enterprise tooling from platforms currently being explored.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3>Data Engineering</h3>
+              <ul class="skill-items">
+                <li>
+                  IBM DataStage &amp; Parallel ETL Development
+                  <span class="skill-note">Enterprise production experience</span>
+                </li>
+                <li>Data Warehousing &amp; Pipeline Maintenance</li>
+                <li>Data Validation, Reconciliation &amp; Duplicate Detection</li>
+                <li>Production Support, Troubleshooting &amp; Root Cause Analysis</li>
+                <li>ServiceNow Incident &amp; Change Management</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Programming</h3>
+              <ul class="skill-items">
+                <li>
+                  SQL (Development &amp; Performance Tuning)
+                  <span class="skill-note">Enterprise production experience</span>
+                </li>
+                <li>Python (Automation, Data &amp; Prototype Engineering)</li>
+                <li>Unix Shell Scripting</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>AI / ML</h3>
+              <ul class="skill-items">
+                <li>Natural Language Processing (NLP) &amp; Text Classification</li>
+                <li>Generative AI &amp; Multimodal AI Research Exploration</li>
+                <li>Machine Learning &amp; TF-IDF Retrieval</li>
+                <li>DistilRoBERTa &amp; BART Model Workflows</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Application Development</h3>
+              <ul class="skill-items">
+                <li>FastAPI (REST &amp; Prototype Backends)</li>
+                <li>Streamlit (Interactive Data &amp; AI Interfaces)</li>
+                <li>React &amp; Vite (Progressive Web Apps)</li>
+                <li>SQLite &amp; Local Application Packaging</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Data Platforms</h3>
+              <ul class="skill-items">
+                <li>
+                  Teradata &amp; Oracle
+                  <span class="skill-note">Enterprise production &amp; SQL tuning experience</span>
+                </li>
+                <li>
+                  Apache Spark, Databricks &amp; Snowflake
+                  <span class="skill-note">Active learning &amp; foundational exploration</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           H. TEACHING INTERESTS
+           ===================================================================== -->
+      <section id="teaching" class="band-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">07. Academic Instruction</span>
+            <h2 class="section-title">Teaching Interests</h2>
+            <p class="section-lead">
+              Subjects aligned with my incoming Assistant Professor appointment at Dayananda Sagar University (scheduled onboarding: 4 January 2027) and industry background.
+            </p>
+          </div>
+
+          <div class="teaching-grid">
+            <article class="teaching-item">
+              <h3>SQL</h3>
+              <p>Query formulation, joins, indexing, analytical SQL, and performance tuning practices.</p>
+            </article>
+            <article class="teaching-item">
+              <h3>Python Programming</h3>
+              <p>Core programming fundamentals, scripting automation, and modular software design.</p>
+            </article>
+            <article class="teaching-item">
+              <h3>Database Management Systems</h3>
+              <p>Relational data modeling, normalization, transaction integrity, and storage concepts.</p>
+            </article>
+            <article class="teaching-item">
+              <h3>Data Engineering</h3>
+              <p>Batch pipelines, data quality, reconciliation, operational monitoring, and reliability.</p>
+            </article>
+            <article class="teaching-item">
+              <h3>Data Warehousing &amp; ETL</h3>
+              <p>Dimensional modeling, enterprise extraction-transformation workflows, and BI readiness.</p>
+            </article>
+            <article class="teaching-item">
+              <h3>Artificial Intelligence &amp; Machine Learning</h3>
+              <p>Foundational machine learning, applied NLP prototypes, and human-centred AI principles.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           I. CERTIFICATIONS & ACHIEVEMENTS
+           ===================================================================== -->
+      <section id="credentials">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">08. Verified Credentials</span>
+            <h2 class="section-title">Certifications &amp; Achievements</h2>
+          </div>
+
+          <div class="credentials-grid">
+            <div class="surface-card">
+              <h3>Completed Certifications</h3>
+              <div class="credential-item">
+                <h4 class="credential-title">Microsoft GitHub Copilot Certification</h4>
+                <p class="credential-sub">Completed certification. Ongoing preparation and study tracks are intentionally excluded from completed credentials.</p>
+              </div>
+            </div>
+
+            <div class="surface-card">
+              <h3>Verified Industry Recognition</h3>
+              <div class="credential-item">
+                <h4 class="credential-title">Two TCS On-the-Spot Awards</h4>
+                <p class="credential-sub">Tata Consultancy Services — individual delivery recognition.</p>
+              </div>
+              <div class="credential-item">
+                <h4 class="credential-title">Three Best Team Awards</h4>
+                <p class="credential-sub">Tata Consultancy Services — collaborative project delivery recognition.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           J. FREELANCE SERVICES
+           ===================================================================== -->
+      <section id="services" class="band-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">09. Consulting &amp; Development</span>
+            <h2 class="section-title">Freelance Services</h2>
+            <p class="section-lead">
+              Available for focused engineering, automation, and prototype engagements tailored to clear technical requirements.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <span class="service-index tabular">01.</span>
+              <h3 class="service-title">SQL Development &amp; Optimization</h3>
+              <p class="service-desc">
+                Writing, refactoring, and tuning complex analytical queries, reconciliation scripts, and relational database logic.
+              </p>
+              <div class="service-action">
+                <button type="button" class="btn btn-quiet service-inquire" data-subject="Inquiry: SQL Development and Optimization">
+                  Inquire About SQL Work
+                </button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <span class="service-index tabular">02.</span>
+              <h3 class="service-title">ETL Development &amp; Pipeline Support</h3>
+              <p class="service-desc">
+                Designing structured batch workflows, data validation checks, duplicate detection, and root cause troubleshooting.
+              </p>
+              <div class="service-action">
+                <button type="button" class="btn btn-quiet service-inquire" data-subject="Inquiry: ETL Development and Pipeline Support">
+                  Inquire About ETL
+                </button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <span class="service-index tabular">03.</span>
+              <h3 class="service-title">Python Automation</h3>
+              <p class="service-desc">
+                Building dependable Python utilities to automate repetitive reporting, file processing, and operational checks.
+              </p>
+              <div class="service-action">
+                <button type="button" class="btn btn-quiet service-inquire" data-subject="Inquiry: Python Automation">
+                  Inquire About Automation
+                </button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <span class="service-index tabular">04.</span>
+              <h3 class="service-title">Web Application Development</h3>
+              <p class="service-desc">
+                Creating clean, responsive web interfaces and utility dashboards using FastAPI, Streamlit, React, or vanilla web standards.
+              </p>
+              <div class="service-action">
+                <button type="button" class="btn btn-quiet service-inquire" data-subject="Inquiry: Web Application Development">
+                  Inquire About Web Apps
+                </button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <span class="service-index tabular">05.</span>
+              <h3 class="service-title">AI / ML Prototype Development</h3>
+              <p class="service-desc">
+                Developing scoped proof-of-concept prototypes for document retrieval, NLP classification, and interactive evaluation tools.
+              </p>
+              <div class="service-action">
+                <button type="button" class="btn btn-quiet service-inquire" data-subject="Inquiry: AI/ML Prototype Development">
+                  Inquire About AI Prototypes
+                </button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <span class="service-index tabular">06.</span>
+              <h3 class="service-title">Technical Consulting</h3>
+              <p class="service-desc">
+                Practical architecture reviews, data workflow advisory, and academic-industry curriculum or project guidance.
+              </p>
+              <div class="service-action">
+                <button type="button" class="btn btn-quiet service-inquire" data-subject="Inquiry: Technical Consulting">
+                  Request Consultation
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           K. CONTACT
+           ===================================================================== -->
+      <section id="contact">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">10. Get in Touch</span>
+            <h2 class="section-title">Contact</h2>
+            <p class="section-lead">
+              Reach out for academic collaboration, teaching opportunities, data engineering roles, or freelance inquiries.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="surface-card">
+              <div class="contact-channel">
+                <span class="channel-label">Direct Email</span>
+                <div class="channel-row">
+                  <a href="mailto:thamizamudhan0631@gmail.com" class="channel-value">thamizamudhan0631@gmail.com</a>
+                  <button type="button" class="btn btn-quiet" id="copy-email-btn">Copy Email</button>
+                </div>
+              </div>
+
+              <div class="contact-channel">
+                <span class="channel-label">LinkedIn</span>
+                <div class="channel-row">
+                  <a
+                    href="https://www.linkedin.com/in/thamizamudhan-k-a439141b1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="channel-value"
+                  >
+                    linkedin.com/in/thamizamudhan-k-a439141b1
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-channel">
+                <span class="channel-label">GitHub</span>
+                <div class="channel-row">
+                  <a
+                    href="https://github.com/tk1573-sys"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="channel-value"
+                  >
+                    github.com/tk1573-sys
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-channel">
+                <span class="channel-label">Portfolio Website Source Code</span>
+                <div class="channel-row">
+                  <a
+                    href="https://github.com/tk1573-sys/thamizamudhan-portfolio"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="channel-value"
+                  >
+                    github.com/tk1573-sys/thamizamudhan-portfolio
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="contact-name">Your Name</label>
+                  <input id="contact-name" name="name" type="text" autocomplete="name" required placeholder="Enter your name" />
+                </div>
+                <div class="field">
+                  <label for="contact-email">Your Email</label>
+                  <input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="Enter your email address" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="contact-subject">Subject</label>
+                <input id="contact-subject" name="subject" type="text" required placeholder="Academic / Data Engineering / Freelance enquiry" />
+              </div>
+
+              <div class="field">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" required placeholder="Tell me about your enquiry..."></textarea>
+              </div>
+
+              <p class="form-note">
+                <strong>Static Portfolio Notice:</strong> Submitting this form opens a pre-filled <code>mailto:</code> email draft in your default mail client — it does not directly send a message over a server. If you use browser webmail without a default mail app configured, click "Copy Message Draft" and email <strong>thamizamudhan0631@gmail.com</strong> directly.
+              </p>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Open Email Draft</button>
+                <button type="button" class="btn btn-secondary" id="copy-draft-btn">Copy Message Draft</button>
+              </div>
+
+              <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =======================================================================
+         FOOTER
+         ======================================================================= -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <div class="footer-brand">Thamiz Amudhan (Thamizhamudhan K.)</div>
+          <p class="footer-note">
+            Data Engineer · Incoming Assistant Professor (4 January 2027) · Part-Time PhD Research Scholar
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="#hero">Top</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+          <a href="https://github.com/tk1573-sys" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/thamizamudhan-k-a439141b1" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="mailto:thamizamudhan0631@gmail.com">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- =======================================================================
+         MINIMAL VANILLA JAVASCRIPT
+         ======================================================================= -->
+    <script>
+      (function () {
+        "use strict";
+
+        // 1. Mobile Navigation Drawer Toggle + Escape & Resize Handling
+        var menuToggle = document.getElementById("menu-toggle");
+        var mobileDrawer = document.getElementById("mobile-drawer");
+        function closeMobileDrawer(restoreFocus) {
+          if (!mobileDrawer || !menuToggle) return;
+          if (mobileDrawer.classList.contains("is-open")) {
+            mobileDrawer.classList.remove("is-open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            if (restoreFocus) {
+              menuToggle.focus();
+            }
+          }
+        }
+
+        if (menuToggle && mobileDrawer) {
+          menuToggle.addEventListener("click", function () {
+            var isOpen = mobileDrawer.classList.toggle("is-open");
+            menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+          });
+
+          var drawerLinks = mobileDrawer.querySelectorAll("a");
+          drawerLinks.forEach(function (link) {
+            link.addEventListener("click", function () {
+              closeMobileDrawer(false);
+            });
+          });
+
+          document.addEventListener("keydown", function (event) {
+            if (event.key === "Escape") {
+              closeMobileDrawer(true);
+            }
+          });
+
+          window.addEventListener("resize", function () {
+            if (window.innerWidth > 900) {
+              closeMobileDrawer(false);
+            }
+          });
+        }
+
+        // 2. Active Navigation Section Highlighting (observes all main sections)
+        var navLinks = Array.prototype.slice.call(document.querySelectorAll(".primary-nav .nav-link"));
+        var allSections = Array.prototype.slice.call(document.querySelectorAll("main > section[id]"));
+
+        if ("IntersectionObserver" in window && allSections.length > 0) {
+          var observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  var activeId = "#" + entry.target.id;
+                  navLinks.forEach(function (link) {
+                    if (link.getAttribute("href") === activeId) {
+                      link.classList.add("is-active");
+                    } else {
+                      link.classList.remove("is-active");
+                    }
+                  });
+                }
+              });
+            },
+            {
+              rootMargin: "-25% 0px -60% 0px",
+              threshold: 0
+            }
+          );
+
+          allSections.forEach(function (section) {
+            observer.observe(section);
+          });
+        }
+
+        // 2b. Subtle Fade-In-On-Scroll for Major Sections (Progressive Enhancement)
+        var prefersReducedMotion =
+          window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        if (!prefersReducedMotion && "IntersectionObserver" in window && allSections.length > 0) {
+          var revealSections = allSections.filter(function (section) {
+            return section.id !== "hero";
+          });
+
+          var revealObserver = new IntersectionObserver(
+            function (entries, obs) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.remove("reveal-pending");
+                  obs.unobserve(entry.target);
+                }
+              });
+            },
+            {
+              rootMargin: "0px 0px -36px 0px",
+              threshold: 0.02
+            }
+          );
+
+          revealSections.forEach(function (section) {
+            var rect = section.getBoundingClientRect();
+            section.classList.add("reveal-section");
+            if (rect.top >= window.innerHeight * 0.92) {
+              section.classList.add("reveal-pending");
+              revealObserver.observe(section);
+            }
+          });
+
+          window.addEventListener("hashchange", function () {
+            var targetId = window.location.hash ? window.location.hash.slice(1) : "";
+            var targetEl = targetId ? document.getElementById(targetId) : null;
+            if (targetEl && targetEl.classList.contains("reveal-pending")) {
+              targetEl.classList.remove("reveal-pending");
+              revealObserver.unobserve(targetEl);
+            }
+          });
+        }
+
+        // 3. Featured Projects Category Filter
+        var filterButtons = document.querySelectorAll(".filter-btn");
+        var featuredCards = document.querySelectorAll("#featured-grid .project-card");
+        var filterStatus = document.getElementById("filter-status");
+
+        filterButtons.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var filter = btn.getAttribute("data-filter");
+            var visibleCount = 0;
+
+            filterButtons.forEach(function (b) {
+              b.classList.remove("is-active");
+              b.setAttribute("aria-pressed", "false");
+            });
+            btn.classList.add("is-active");
+            btn.setAttribute("aria-pressed", "true");
+
+            featuredCards.forEach(function (card) {
+              var category = card.getAttribute("data-category");
+              if (filter === "all" || category === filter) {
+                card.classList.remove("is-hidden");
+                visibleCount += 1;
+              } else {
+                card.classList.add("is-hidden");
+              }
+            });
+
+            if (filterStatus) {
+              filterStatus.textContent =
+                "Showing " +
+                visibleCount +
+                (visibleCount === 1 ? " featured project" : " featured projects") +
+                " · Architectural diagrams depict system structure";
+            }
+          });
+        });
+
+        // 4. Additional Projects Expand / Collapse Toggle
+        var toggleAdditionalBtn = document.getElementById("toggle-additional-btn");
+        var additionalGrid = document.getElementById("additional-projects-grid");
+        if (toggleAdditionalBtn && additionalGrid) {
+          toggleAdditionalBtn.addEventListener("click", function () {
+            var collapsed = additionalGrid.classList.toggle("is-collapsed");
+            toggleAdditionalBtn.setAttribute("aria-expanded", collapsed ? "false" : "true");
+            toggleAdditionalBtn.textContent = collapsed ? "Show Additional Projects" : "Hide Additional Projects";
+          });
+        }
+
+        // 5. Freelance Service Inquiry -> Pre-fill Contact Form Subject
+        var inquireButtons = document.querySelectorAll(".service-inquire");
+        var subjectInput = document.getElementById("contact-subject");
+        var messageInput = document.getElementById("contact-message");
+        var contactSection = document.getElementById("contact");
+
+        inquireButtons.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var subjectText = btn.getAttribute("data-subject") || "";
+            if (subjectInput) {
+              subjectInput.value = subjectText;
+            }
+            if (contactSection) {
+              contactSection.scrollIntoView({ behavior: "smooth" });
+            }
+            if (messageInput) {
+              setTimeout(function () {
+                try {
+                  messageInput.focus({ preventScroll: true });
+                } catch (e) {
+                  messageInput.focus();
+                }
+              }, 350);
+            }
+          });
+        });
+
+        // Reliable Clipboard Helper (works across HTTPS, localhost, and file:// contexts)
+        function copyTextSafe(text, onSuccess, onFailure) {
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+            navigator.clipboard.writeText(text).then(onSuccess).catch(function () {
+              fallbackCopy(text, onSuccess, onFailure);
+            });
+          } else {
+            fallbackCopy(text, onSuccess, onFailure);
+          }
+        }
+
+        function fallbackCopy(text, onSuccess, onFailure) {
+          try {
+            var tempArea = document.createElement("textarea");
+            tempArea.value = text;
+            tempArea.setAttribute("readonly", "");
+            tempArea.style.position = "fixed";
+            tempArea.style.left = "-9999px";
+            document.body.appendChild(tempArea);
+            tempArea.select();
+            var copied = document.execCommand("copy");
+            document.body.removeChild(tempArea);
+            if (copied) {
+              onSuccess();
+            } else {
+              onFailure();
+            }
+          } catch (err) {
+            onFailure();
+          }
+        }
+
+        // 6. Copy Email Helper
+        var copyEmailBtn = document.getElementById("copy-email-btn");
+        if (copyEmailBtn) {
+          copyEmailBtn.addEventListener("click", function () {
+            var emailAddress = "thamizamudhan0631@gmail.com";
+            copyTextSafe(
+              emailAddress,
+              function () {
+                copyEmailBtn.textContent = "Copied";
+                setTimeout(function () {
+                  copyEmailBtn.textContent = "Copy Email";
+                }, 2000);
+              },
+              function () {
+                window.location.href = "mailto:" + emailAddress;
+              }
+            );
+          });
+        }
+
+        // 7. Contact Form Honest Mailto Fallback & Draft Copier
+        var contactForm = document.getElementById("contact-form");
+        var nameInput = document.getElementById("contact-name");
+        var emailInput = document.getElementById("contact-email");
+        var copyDraftBtn = document.getElementById("copy-draft-btn");
+        var formFeedback = document.getElementById("form-feedback");
+
+        function setFeedback(text, isError) {
+          if (!formFeedback) return;
+          formFeedback.textContent = text;
+          if (isError) {
+            formFeedback.classList.add("is-error");
+          } else {
+            formFeedback.classList.remove("is-error");
+          }
+        }
+
+        function validateFormFields() {
+          var name = nameInput ? nameInput.value.trim() : "";
+          var email = emailInput ? emailInput.value.trim() : "";
+          var subject = subjectInput ? subjectInput.value.trim() : "";
+          var message = messageInput ? messageInput.value.trim() : "";
+          var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+          if (!name) {
+            setFeedback("Please enter your name before continuing.", true);
+            if (nameInput) nameInput.focus();
+            return null;
+          }
+          if (!email || !emailPattern.test(email)) {
+            setFeedback("Please enter a valid email address.", true);
+            if (emailInput) emailInput.focus();
+            return null;
+          }
+          if (!subject) {
+            setFeedback("Please enter a subject for your message.", true);
+            if (subjectInput) subjectInput.focus();
+            return null;
+          }
+          if (!message) {
+            setFeedback("Please write your message before continuing.", true);
+            if (messageInput) messageInput.focus();
+            return null;
+          }
+          return { name: name, email: email, subject: subject, message: message };
+        }
+
+        if (contactForm) {
+          contactForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+            var data = validateFormFields();
+            if (!data) return;
+
+            var bodyText =
+              "Name: " + data.name + "\n" +
+              "Reply Email: " + data.email + "\n\n" +
+              data.message;
+
+            var mailtoUrl =
+              "mailto:thamizamudhan0631@gmail.com?subject=" +
+              encodeURIComponent(data.subject) +
+              "&body=" +
+              encodeURIComponent(bodyText);
+
+            setFeedback(
+              "Opening your default email client with a pre-filled draft to thamizamudhan0631@gmail.com. Because this site has no backend, please send the email from your mail app (or use Copy Message Draft).",
+              false
+            );
+            window.location.href = mailtoUrl;
+          });
+        }
+
+        if (copyDraftBtn) {
+          copyDraftBtn.addEventListener("click", function () {
+            var data = validateFormFields();
+            if (!data) return;
+
+            var fullDraft =
+              "To: thamizamudhan0631@gmail.com\n" +
+              "Subject: " + data.subject + "\n" +
+              "From: " + data.name + " <" + data.email + ">\n\n" +
+              data.message;
+
+            copyTextSafe(
+              fullDraft,
+              function () {
+                setFeedback(
+                  "Message draft copied to your clipboard. Paste it into your email client and send it to thamizamudhan0631@gmail.com.",
+                  false
+                );
+              },
+              function () {
+                setFeedback(
+                  "Clipboard access is unavailable in this browser context. Please use Open Email Draft or email thamizamudhan0631@gmail.com directly.",
+                  true
+                );
+              }
+            );
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
