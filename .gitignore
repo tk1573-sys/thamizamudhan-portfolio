@@ -1,8 +1,21 @@
-node_modules
-.next
-out
-build
-.env
-.env.local
-.DS_Store
+# Dependencies & builds
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+
+# TypeScript & Next generated files
 *.tsbuildinfo
+next-env.d.ts
+
+# Environment & local artifacts
+.env*
+!.env.example
+.DS_Store
+*.log
+*.zip
+.aistudio/
+
+
